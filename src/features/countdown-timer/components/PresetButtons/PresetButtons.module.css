@@ -1,0 +1,22 @@
+.presetButtons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.presetButton {
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+.presetButton:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+@media (max-width: 480px) {
+  .presetButtons {
+    gap: 8px;
+  }
+}

@@ -1,0 +1,21 @@
+.input {
+  padding: 10px;
+  border: 2px solid var(--color-input);
+  border-radius: var(--radius);
+  font-size: 1.2rem;
+  width: 80px;
+  text-align: center;
+  font-family: inherit;
+  background-color: var(--color-card);
+  color: var(--color-card-foreground);
+}
+
+.input:focus {
+  border-color: var(--color-ring);
+  outline: none;
+}
+
+.input:disabled {
+  background-color: var(--color-muted);
+  cursor: not-allowed;
+}

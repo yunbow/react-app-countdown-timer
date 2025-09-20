@@ -1,0 +1,28 @@
+.timerDisplay {
+  background-color: var(--color-muted);
+  border-radius: var(--radius);
+  padding: 20px 0;
+  margin: 20px 0;
+  text-align: center;
+  box-shadow: inset 0 2px 5px hsl(0 0% 0% / 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.colon {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: var(--color-foreground);
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { 
+    opacity: 1; 
+  }
+  50% { 
+    opacity: 0.5; 
+  }
+}

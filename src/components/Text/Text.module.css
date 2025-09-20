@@ -1,0 +1,36 @@
+.text {
+  margin: 0;
+  font-family: inherit;
+}
+
+.heading {
+  color: var(--color-foreground);
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.title {
+  color: var(--color-foreground);
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.body {
+  color: var(--color-muted-foreground);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.timer {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: var(--color-foreground);
+}
+
+.status {
+  color: var(--color-muted-foreground);
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
